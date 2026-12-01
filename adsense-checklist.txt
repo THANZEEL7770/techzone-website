@@ -1,0 +1,20 @@
+TECHZONE — ADSENSE PREPARATION CHECKLIST
+========================================
+[ ] Website fully published and accessible.
+[ ] All navigation links work.
+[ ] Contact email is real and monitored.
+[ ] About page identifies the real site owner/publisher accurately.
+[ ] Privacy policy matches actual cookies, analytics, forms and advertising.
+[ ] Disclaimer and editorial policy are accurate.
+[ ] Starter articles are fact-checked, expanded and include original value.
+[ ] Reliable source links are added for factual/technical claims.
+[ ] No copied articles, unlicensed images, fabricated reviews or fake author credentials.
+[ ] Site works on mobile and desktop.
+[ ] No empty categories, broken pages or placeholder text.
+[ ] Sitemap and robots.txt contain the real live domain.
+[ ] Google Search Console setup and indexing checked.
+[ ] Site owner is eligible under AdSense age/account requirements.
+[ ] No self-clicks, paid fake traffic or requests for others to click ads.
+[ ] Read current Google Publisher Policies before applying.
+
+Reminder: Google sets the final review decision. Meeting a checklist does not guarantee approval.
